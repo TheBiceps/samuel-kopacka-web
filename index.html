@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Samuel Kopačka, cinematographer and photographer</title>
+<meta name="description" content="Portfolio of Samuel Kopačka: photography, cinematography and aerial work. Director of photography on the documentary film Retronaut.">
+<meta property="og:title" content="Samuel Kopačka, cinematographer and photographer">
+<meta property="og:description" content="Photography, cinematography and aerial work.">
+<meta property="og:image" content="photos/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#e6e8e9">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/archivo-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="photos/work/jaguar.webp" as="image">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="is-intro">
+<a class="skip" href="#work">Skip to the work</a>
+<div id="wall" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <a class="nav-name" href="#top">Samuel Kopačka</a>
+  <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">Menu</button>
+  <nav id="navLinks" aria-label="Main">
+    <a href="#work">Work</a>
+    <a href="#reel">Reel</a>
+    <a href="#retronaut">Retronaut</a>
+    <a href="#archive">Archive</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <!-- 1. OPENING: one frame that changes shape with every craft -->
+  <section class="stage" id="top">
+    <div class="stick" id="stage">
+      <h1 class="name name-ink" aria-label="Samuel Kopačka"><span>Samuel</span><span>Kopačka</span></h1>
+
+      <div class="layer" id="lPhoto">
+        <img src="photos/work/jaguar.webp" alt="Silver Jaguar E-Type parked on cobblestones under dark trees" data-focus="0.68,0.57">
+        <div class="burst" id="burst" aria-hidden="true"></div>
+        <div class="shade" id="heroShade"></div>
+        <div class="name name-paper" aria-hidden="true"><span>Samuel</span><span>Kopačka</span></div>
+      </div>
+      <div class="layer" id="lFilm">
+        <img src="photos/work/film-still.webp" alt="Film still of a man in a green jacket speaking inside a chapel" data-focus="0.5,0.5">
+      </div>
+      <div class="layer" id="lAir">
+        <img src="photos/work/sardinia-aerial.webp" alt="Pink rocks in turquoise sea, seen from straight above" data-focus="0.5,0.62">
+        <div class="shade shade-air"></div>
+      </div>
+
+      <div class="craft craft-photo" id="cPhoto">
+        <h2><span>Photography</span></h2>
+        <p>Portraits, motorsport, streets and landscapes. In colour, or in black and white.</p>
+      </div>
+      <div class="craft craft-film" id="cFilm">
+        <h2><span>Cinematography</span></h2>
+        <p>Director of photography on the documentary Retronaut and on films for brands.</p>
+      </div>
+      <div class="craft craft-air" id="cAir">
+        <h2><span>Aerial</span></h2>
+        <p>Licensed drone pilot. Stills and footage from above.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. SELECTED WORK: photos and captions come from content.js -->
+  <section class="about" data-wall="#e6e8e9">
+    <p class="lines" id="about">Samuel Kopačka photographs and films people, machines and places. He works from the ground, from the passenger seat and from the air.</p>
+  </section>
+  <section class="works" id="work" aria-label="Selected work"></section>
+
+  <!-- 3. REEL -->
+  <section class="reel" id="reel" data-wall="#0b0c0d">
+    <div class="stick">
+      <div class="layer" id="lReel"><video id="reelVideo" muted loop playsinline preload="metadata"></video><div class="shade shade-reel"></div></div>
+      <button class="play" id="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14.5-8.5z"/></svg><span>Play the reel</span></button>
+    </div>
+  </section>
+
+  <!-- 4. RETRONAUT -->
+  <section class="retro" id="retronaut" data-wall="#060505">
+    <div class="retro-run"><div class="stick" id="retroStage">
+      <img class="cinema" id="cinema" src="photos/retronaut/premiere.webp" alt="The premiere of Retronaut: a man at a microphone in front of a white cinema screen" loading="lazy">
+      <div class="flood" id="flood" aria-hidden="true"></div>
+      <h2 class="wordmark" id="wordmark">retronaut</h2>
+      <p class="wordmark-sub" id="wordmarkSub">A documentary film</p>
+      <div class="film" id="film">
+        <div class="film-frame">
+          <img src="photos/retronaut/still-1-barber.webp" alt="A man smokes while a barber in a red bandana cuts his hair" loading="lazy">
+          <img src="photos/retronaut/still-2-loafers.webp" alt="Red loafers and white socks on sunlit concrete" loading="lazy">
+          <img src="photos/retronaut/still-3-cigarette.webp" alt="A hand with a ring holding a cigarette in the dark" loading="lazy">
+          <img src="photos/retronaut/still-4-portrait.webp" alt="Close profile of a bearded man lost in thought, in warm light" loading="lazy">
+        </div>
+        <div class="subs">
+          <p><span lang="sk">Žiadny sterilný salón. Len surová pravda,</span><span>No sterile salon. Only the raw truth,</span></p>
+          <p><span lang="sk">červené mokasíny</span><span>red loafers</span></p>
+          <p><span lang="sk">a posledný šluk.</span><span>and one last drag.</span></p>
+          <p><span lang="sk">Retronaut nie je o návrate späť, ale o hľadaní autenticity v digitálnom hluku.</span><span>Retronaut is not about going back. It is about finding what is real in the digital noise.</span></p>
+        </div>
+      </div>
+    </div>
+    </div>
+    <div class="credits">
+      <figure><img src="photos/retronaut/poster.webp" width="1440" height="1800" alt="Retronaut poster: a cyclist leaning on the handlebars of a red road bike" loading="lazy"></figure>
+      <div>
+        <p class="logline">The story of an ordinary man with an extraordinary style.</p>
+        <dl>
+          <div><dt>Directed by</dt><dd>Viliam Kittler</dd></div>
+          <div><dt>Director of photography</dt><dd>Samuel Kopačka</dd></div>
+          <div><dt>Starring</dt><dd>Pavol Adamkovič</dd></div>
+          <div><dt>Premiere</dt><dd>13 November 2026, Kino Topoľčany</dd></div>
+        </dl>
+        <a class="link" href="https://www.instagram.com/retronaut.film/" target="_blank" rel="noopener">Follow the film on Instagram</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. ARCHIVE: photos come from content.js -->
+  <section class="archive" id="archive" data-wall="#e6e8e9">
+    <div class="stick" id="archiveStage">
+      <canvas id="sheet" aria-hidden="true"></canvas>
+      <div class="archive-head" id="archiveHead"><h2>Archive</h2><p>Pick any frame to open it.</p></div>
+      <div class="tiles" id="tiles"></div>
+    </div>
+  </section>
+
+  <!-- 6. CONTACT -->
+  <section class="contact" id="contact" data-wall="#e6e8e9">
+    <h2 id="contactTitle"><span>Let’s shoot</span></h2>
+    <form id="form" novalidate>
+      <fieldset>
+        <legend>What do you need?</legend>
+        <label class="chip"><input type="radio" name="type" value="Photography" checked><span>Photography</span></label>
+        <label class="chip"><input type="radio" name="type" value="Film"><span>Film</span></label>
+        <label class="chip"><input type="radio" name="type" value="Aerial"><span>Aerial</span></label>
+        <label class="chip"><input type="radio" name="type" value="Something else"><span>Something else</span></label>
+      </fieldset>
+      <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required><p class="err" id="e-name"></p></div>
+      <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required><p class="err" id="e-email"></p></div>
+      <div class="field wide"><label for="f-msg">What, where and when</label><textarea id="f-msg" name="message" rows="3" required></textarea><p class="err" id="e-msg"></p></div>
+      <div class="wide send"><button type="submit" class="btn">Send message</button><p id="formNote" role="status"></p></div>
+    </form>
+    <footer>
+      <span>Samuel Kopačka</span>
+      <a class="link" href="https://www.instagram.com/samokopacka/" target="_blank" rel="noopener">Instagram</a>
+      <a class="link" href="#top">Back to top</a>
+    </footer>
+  </section>
+</main>
+
+<dialog class="lightbox" id="lightbox" aria-label="Photo viewer">
+  <img id="lbImg" alt="">
+  <div class="lb-bar"><p id="lbCap"></p><div><button id="lbPrev">Previous</button><button id="lbNext">Next</button><button id="lbClose">Close</button></div></div>
+</dialog>
+<dialog class="player" id="player" aria-label="Showreel">
+  <video id="playerVideo" controls playsinline preload="none"></video>
+  <button id="playerClose">Close</button>
+</dialog>
+
+<script src="vendor/lenis.min.js"></script>
+<script src="content.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
