@@ -70,7 +70,7 @@
 
     const W600 = 'font-weight:600;font-family:Archivo;', wide = W600 + 'letter-spacing:-.045em;font-stretch:125%';
     const fs = mobile ? (vw - pad * 2) / Math.max(textWidth('Samuel', wide), textWidth('Kopačka', wide)) * .98
-                      : (vw - pad * 2) / (textWidth('Samuel', wide) + textWidth('Kopačka', wide) + .2);
+                      : (vw - pad * 2) / (textWidth('Samuel', wide) + textWidth('Kopačka', wide) + .3);
     names.forEach(n => n.style.fontSize = fs + 'px'); nameH = names[0].offsetHeight;
 
     const put = (el, word, css, width, max) => { const s = Math.min(width / textWidth(word, W600 + 'letter-spacing:-.035em;' + css), max); $('h2', el).style.fontSize = s + 'px'; return s; };
@@ -188,7 +188,7 @@
     // a few at a time, and draw each one once at 1px, so the graphics card has them before the zoom starts
     const queue = [[shots[startAt], 'big', shots[startAt].full], ...shots.map(s => [s, 'im', s.thumb])];
     const next = async () => { const job = queue.shift(); if (!job) return; const [s, key, src] = job; try { const b = await load(src); ctx.drawImage(b, 0, 0, 1, 1); s[key] = b; archDirty = true; } catch {} requestAnimationFrame(next); };
-    next(); next(); next();
+    for (let i = 0; i < 6; i++) next();
   }
   const crop = (im, x, y, w, h) => {
     const nw = im.naturalWidth || im.width, nh = im.naturalHeight || im.height, k = Math.min(nw / w, nh / h), sw = w * k, sh = h * k;
@@ -302,7 +302,7 @@
 
   /* ---------- splash: a burst of photographs, then the frame opens ---------- */
   let introDone = false, introStart = 0;
-  function endIntro() { if (introDone) return; introDone = true; intro = 1; burst.remove(); body.classList.remove('is-intro'); lenis && lenis.start(); render(); [iFilm, iAir].forEach(i => i.decode().catch(() => {})); }
+  function endIntro() { if (introDone) return; introDone = true; intro = 1; burst.remove(); body.classList.remove('is-intro'); lenis && lenis.start(); layout(); [iFilm, iAir].forEach(i => i.decode().catch(() => {})); }
   async function splash() {
     lenis && lenis.stop();
     const ids = ['37', '01', '78', '15', '33', '50', '09', '62', '10', '00', '26', '58', '24', '68', '11'].filter(i => shots.some(s => s.id === i));
