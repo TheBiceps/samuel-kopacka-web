@@ -39,6 +39,10 @@ node tools/serve.mjs
 
 Then open http://localhost:4321
 
+## Publishing
+
+The site is live at https://samokopacka.com. Every push to the `main` branch goes live by itself in about a minute. To try something first, push it to another branch: Vercel builds a separate preview of it and the live site stays the same.
+
 ## Notes for an AI assistant
 
 * Keep it dependency free. The only library is Lenis (smooth scroll), stored in `vendor/`.
